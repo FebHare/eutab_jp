@@ -24,7 +24,7 @@ eutab_mindlink_commando_army = {
 			has_building = building_eutab_adv_clone_vats
 		}
 	}
-	potential_country = { has_ethic = ethic_fanatic_militarist }
+	potential_country = { is_fanatic_militarist = yes }
 	potential = {
 		from = {
 			NOR = {

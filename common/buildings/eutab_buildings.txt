@@ -1201,8 +1201,7 @@ building_eutab_adaptation_lab = {
 	}
 
 	potential = {
-		exists = owner
-        owner = { has_ethic = ethic_fanatic_egalitarian }
+        owner? = { is_fanatic_egalitarian = yes }
     }
 
 	allow = {
@@ -1246,7 +1245,7 @@ building_eutab_adaptation_lab = {
 
 	destroy_trigger = {
 		exists = owner
-		owner = { NOT = { has_ethic = ethic_fanatic_egalitarian } }
+        owner = { is_fanatic_egalitarian = no }
 	}
 }
 
@@ -1338,8 +1337,7 @@ building_eutab_purity_centre = {
 	}
 
 	potential = {
-		exists = owner
-		owner = { has_ethic = ethic_fanatic_xenophobe }
+        owner? = { is_fanatic_xenophobe = yes }
 	}
 
 	allow = {
@@ -1385,7 +1383,7 @@ building_eutab_purity_centre = {
 
 	destroy_trigger = {
 		exists = owner
-		owner = { NOT = { has_ethic = ethic_fanatic_xenophobe } }
+        owner = { is_fanatic_xenophobe = no }
 	}
 
 	convert_to = {
@@ -1655,8 +1653,7 @@ building_eutab_medigel_cultivator = {
 
 	potential = {
 		NOT = { has_modifier = slave_colony }
-		exists = owner
-		owner = { has_ethic = ethic_fanatic_xenophile }
+        owner? = { is_fanatic_xenophile = yes }
 	}
 
 	allow = {
@@ -1708,11 +1705,9 @@ building_eutab_medigel_cultivator = {
 
 	destroy_trigger = {
 		exists = owner
-		owner = {
-			OR = {
-				NOT = { has_ethic = ethic_fanatic_xenophile }
-				has_modifier = slave_colony
-			}
+		OR = {
+			has_modifier = slave_colony
+	        owner = { is_fanatic_xenophile = no }
 		}
 	}
 }
@@ -2012,8 +2007,7 @@ building_eutab_genetic_data_vault = {
 			has_modifier = slave_colony
 			has_modifier = penal_colony
 		}
-		exists = owner
-		owner = { has_ethic = ethic_fanatic_pacifist }
+        owner? = { is_fanatic_pacifist = yes }
 
 		OR = {
 			has_carrier_flag = ignore_ai_building_limitations
@@ -2078,7 +2072,7 @@ building_eutab_genetic_data_vault = {
 			OR = {
 				has_modifier = resort_colony
 				has_modifier = slave_colony
-				owner = { NOT = { has_ethic = ethic_fanatic_pacifist } }
+		        owner = { is_fanatic_pacifist = no }
 			}
 			AND = {
 				owner = { is_ai = yes }
@@ -2110,8 +2104,7 @@ building_eutab_afterlife_vault = {
 			has_modifier = slave_colony
 			has_modifier = penal_colony
 		}
-		exists = owner
-		owner = { has_ethic = ethic_fanatic_pacifist }
+        owner? = { is_fanatic_pacifist = yes }
 
 		OR = {
 			has_carrier_flag = ignore_ai_building_limitations
@@ -2178,7 +2171,7 @@ building_eutab_afterlife_vault = {
 			NOR = {
 				has_modifier = resort_colony
 				has_modifier = slave_colony
-				owner = { NOT = { has_ethic = ethic_fanatic_pacifist } }
+		        owner = { is_fanatic_pacifist = no }
 			}
 			AND = {
 				owner = { is_ai = yes }
@@ -2486,6 +2479,34 @@ building_eutab_adv_clone_vats = {
 		AMOUNT = 4.5
 	}
 
+	inline_script = {
+		script = output/bonus_pop_growth
+		TRIGGER = "owner? = {
+			has_cloning_tradition = yes
+			NOT = {
+				has_tradition = tr_genetics_efficient_cloning
+			}
+		}"
+		AMOUNT = 1.5
+	}
+
+	inline_script = {
+		script = output/bonus_pop_growth
+		TRIGGER = "owner? = {
+			has_cloning_tradition = yes
+			has_tradition = tr_genetics_efficient_cloning
+		}"
+		AMOUNT = 3
+	}
+
+	inline_script = {
+		script = output/bonus_pop_growth
+		TRIGGER = "owner? = {
+			has_country_flag = has_hall_module_propagation
+		}"
+		AMOUNT = @galactic_hall_module_propagation_assembly
+	}
+
 	triggered_planet_modifier = {
 		potential = {
 			exists = owner
@@ -2514,26 +2535,6 @@ building_eutab_adv_clone_vats = {
 		modifier = {
 			auto_mod_monthly_add = 300
 		}
-	}
-
-	triggered_planet_modifier = {
-		potential = {
-			exists = owner
-			owner = { has_tradition = tr_genetics_efficient_cloning }
-		}
-		modifier = {
-			fake_pop_growth_mod = 1.5
-		}
-	}
-
-	triggered_planet_pop_group_modifier_for_all = {
-		potential = {
-			exists = owner
-			owner = {
-				has_tradition = tr_genetics_efficient_cloning
-			}
-		}
-		bonus_pop_growth = 1.5
 	}
 
 	triggered_planet_modifier = {
@@ -2676,8 +2677,7 @@ building_eutab_symbol_unity = {
 
 	potential = {
 		NOT = { has_modifier = slave_colony }
-		exists = owner
-		owner = { has_ethic = ethic_fanatic_spiritualist }
+        owner? = { is_fanatic_spiritualist = yes }
 	}
 
 	allow = {
@@ -2717,11 +2717,9 @@ building_eutab_symbol_unity = {
 
 	destroy_trigger = {
 		exists = owner
-		owner = {
-			OR = {
-				NOT = { has_ethic = ethic_fanatic_spiritualist }
-				prev = { has_modifier = slave_colony }
-			}
+		OR = {
+			owner = { is_fanatic_spiritualist = no }
+			has_modifier = slave_colony
 		}
 	}
 }

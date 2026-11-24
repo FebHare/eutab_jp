@@ -1,0 +1,46 @@
+# usage:
+# inline_script = {
+# 	script = decision/decision_eutab_ai_helper_common
+# 	STRATEGIC_RESOURCE_COST = "exotic_gases = @b4_rare_cost"
+# }
+owned_planets_only = yes
+sound = event_ai_started
+icon = decision_resources
+# enactment_time = @[b2_time + b4_time]
+enactment_time = {
+	base = @b2_time
+	add = @b4_time
+}
+
+resources = {
+	category = planet_buildings
+	cost = {
+		minerals = 1
+		energy = 0.25
+		mult = value:eutab_ai_helper_decision_cost_minerals
+	}
+	cost = {
+		# minerals = @[b2_minerals + b4_minerals]
+		# energy = @[(b2_minerals + b4_minerals) / 4]
+		# exotic_gases = @b4_rare_cost
+		$STRATEGIC_RESOURCE_COST$
+	}
+}
+
+abort_trigger = {
+	OR = {
+		free_building_slots <= 0
+		NOT = { has_active_building = building_eutab_hive_alpha_node }
+	}
+}
+
+show_tech_unlock_if = { always = no }
+
+ai_weight = {
+	weight = 100
+	modifier = {
+		multiply = 1.33
+		is_planet_class = pc_hive
+	}
+}
+

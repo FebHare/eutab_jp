@@ -1,0 +1,28 @@
+{
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "testing.defaultGutterClickAction": "debug",
+    "cSpell.ignorePaths": [
+        "docs/**"
+    ],
+    // Ruff設定
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit",
+            "source.fixAll": "explicit"
+        }
+    },
+    // github copilot
+    // 相談したいときにのみ、trueにする
+    "github.copilot.enable": {
+        // "*": true
+        "*": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": false
+
+}

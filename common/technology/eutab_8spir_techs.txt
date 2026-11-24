@@ -141,7 +141,7 @@ tech_eutab_alien_salvation = {
 	weight_modifier = {
 		modifier = {
 			factor = 3
-			has_ethic = ethic_fanatic_pacifist
+			is_fanatic_spiritualist = yes
 		}
 	}
 }
@@ -220,7 +220,7 @@ tech_eutab_sleep_sub_trance = {
 	weight = @tier3weight2
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_spiritualist
+		is_fanatic_spiritualist = yes
 		has_genetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -239,7 +239,7 @@ tech_eutab_gene_memory = {
 	weight = @tier4weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_spiritualist
+		is_fanatic_spiritualist = yes
 		has_genetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -260,7 +260,7 @@ tech_eutab_technician_priests = {
 	weight = @tier3weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_spiritualist
+		is_fanatic_spiritualist = yes
 		has_cybernetic_ascension = yes
 		# OR = {
 		# 	has_ascension_perk = ap_the_flesh_is_weak
@@ -284,7 +284,7 @@ tech_eutab_shedding_sin = {
 	weight = @tier4weight1
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_spiritualist
+		is_fanatic_spiritualist = yes
 		has_synthetic_ascension = yes
 		# OR = {
 		# 	has_ascension_perk = ap_the_flesh_is_weak
@@ -315,7 +315,7 @@ tech_eutab_planet_prayers = {
 	weight = @tier4weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_spiritualist
+		is_fanatic_spiritualist = yes
 		eutab_has_mind_over_matter_or_similar = yes
 	}
 	gateway = eu_fanatic
@@ -336,7 +336,7 @@ tech_eutab_golden_path = {
 	weight = @tier5weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_spiritualist
+		is_fanatic_spiritualist = yes
 		eutab_has_mind_over_matter_or_similar = yes
 	}
 	gateway = eu_fanatic

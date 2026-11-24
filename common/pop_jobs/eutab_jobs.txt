@@ -12,6 +12,8 @@ eutab_master_bio = {
 		}
 	}
 
+	tags = { research }
+
 	possible_pre_triggers = {
 		has_owner = yes
 		is_enslaved = no
@@ -64,6 +66,22 @@ eutab_master_bio = {
 	}
 
 	inline_script = jobs/automodding_priority_research
+
+	# same as biologist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				biologist_is_zookeeper_trigger = yes
+			}
+		}
+		ethic_materialist = @leader_background_ethic_match
+	}
 }
 
 # Minor Noble
@@ -122,6 +140,46 @@ eutab_minor_noble = {
 	}
 
 	inline_script = jobs/automodding_priority_unity
+
+	# based on politician, but it is assumed "politician_is_noble = yes".
+	leader_background_class_weight = {
+		official = @leader_background_class_match
+		commander = @leader_background_class_match
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_spiritualist = @leader_background_ethic_match
+		ethic_authoritarian = @leader_background_ethic_match
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				OR = {
+					politician_is_merchant = yes
+					politician_is_executive = yes
+				}
+			}
+		}
+		ethic_materialist = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				OR = {
+					politician_is_science_director = yes
+					politician_is_augmentation_merchant = yes
+					politician_is_visionary = yes
+				}
+			}
+		}
+		ethic_xenophobe = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				politician_is_planetary_warden = yes
+			}
+		}
+	}
 }
 
 # Gladiator
@@ -233,6 +291,15 @@ eutab_gladiator = {
 	}
 
 	inline_script = jobs/automodding_priority_charisma
+
+	# based on knight.
+	leader_background_class_weight = {
+		commander = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_militarist = @leader_background_ethic_match
+	}
 }
 
 # Xenoanthropologist
@@ -289,6 +356,22 @@ eutab_anthro = {
 	}
 
 	inline_script = jobs/automodding_priority_unity
+
+	# same as biologist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				biologist_is_zookeeper_trigger = yes
+			}
+		}
+		ethic_materialist = @leader_background_ethic_match
+	}
 }
 
 # Park Ranger
@@ -342,6 +425,22 @@ eutab_ranger = {
 	}
 
 	inline_script = jobs/automodding_priority_unity
+
+	# same as biologist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				biologist_is_zookeeper_trigger = yes
+			}
+		}
+		ethic_materialist = @leader_background_ethic_match
+	}
 }
 
 # Street Judge
@@ -479,6 +578,37 @@ eutab_judge = {
 	}
 
 	inline_script = jobs/automodding_priority_unity
+
+	# same as enforcer.
+	leader_background_class_weight = {
+		official = {
+			base = 0
+			modifier = {
+				add = @leader_background_class_match
+				enforcer_is_educator_trigger = yes
+			}
+		}
+		commander = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_egalitarian = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				enforcer_is_educator_trigger = yes
+			}
+		}
+		ethic_pacifist = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				enforcer_is_educator_trigger = yes
+			}
+		}
+		ethic_authoritarian = @leader_background_ethic_match
+		ethic_xenophobe = @leader_background_ethic_match
+	}
 }
 
 # Siphon Drone
@@ -647,6 +777,22 @@ eutab_genetic_chronicler = {
 	}
 
 	inline_script = jobs/automodding_priority_research
+
+	# same as biologist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				biologist_is_zookeeper_trigger = yes
+			}
+		}
+		ethic_materialist = @leader_background_ethic_match
+	}
 }
 
 # Shroud Lord
@@ -713,4 +859,27 @@ eutab_shroud_lord = {
 	}
 
 	inline_script = jobs/automodding_priority_unity
+
+	# same as telepath.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_spiritualist = @leader_background_ethic_match
+		ethic_egalitarian = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				enforcer_is_educator_trigger = yes
+			}
+		}
+		ethic_pacifist = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				enforcer_is_educator_trigger = yes
+			}
+		}
+	}
 }

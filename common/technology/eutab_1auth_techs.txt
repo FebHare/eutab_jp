@@ -150,7 +150,7 @@ tech_eutab_colonial_conscription = {
 	weight_modifier = {
 		modifier = {
 			factor = 3
-			has_ethic = ethic_fanatic_authoritarian
+        	is_fanatic_authoritarian = yes
 		}
 	}
 }
@@ -231,7 +231,7 @@ tech_eutab_breeding_loyalty = {
 	weight = @tier3weight2
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_authoritarian
+       	is_fanatic_authoritarian = yes
 		has_genetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -251,7 +251,7 @@ tech_eutab_gods_and_masters = {
 	weight = @tier4weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_authoritarian
+       	is_fanatic_authoritarian = yes
 		has_genetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -272,7 +272,7 @@ tech_eutab_virtual_viceroys = {
 	weight = @tier3weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_authoritarian
+		is_fanatic_authoritarian = yes
 		has_cybernetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -297,7 +297,7 @@ tech_eutab_machine_hierachy = {
 	weight = @tier4weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_authoritarian
+		is_fanatic_authoritarian = yes
 		has_synthetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -326,7 +326,7 @@ tech_eutab_shroud_ministry = {
 	weight = @tier4weight2
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_authoritarian
+       	is_fanatic_authoritarian = yes
 		eutab_has_mind_over_matter_or_similar = yes
 	}
 	gateway = eu_fanatic
@@ -351,7 +351,7 @@ tech_eutab_prescient_lord = {
 	weight = @tier4weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_authoritarian
+       	is_fanatic_authoritarian = yes
 		eutab_has_mind_over_matter_or_similar = yes
 	}
 	gateway = eu_fanatic

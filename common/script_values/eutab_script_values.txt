@@ -149,3 +149,8 @@ eutab_research_from_building_eutab_xeno_sub_ins = {
 		mult = 1.5
 	}
 }
+
+eutab_ai_helper_decision_cost_minerals = {
+	base = @b2_minerals
+	add = @b4_minerals
+}

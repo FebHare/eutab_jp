@@ -333,6 +333,14 @@ building_clone_vats = {
 		AMOUNT = 4.5
 	}
 
+	inline_script = {
+		script = output/bonus_pop_growth
+		TRIGGER = "owner? = {
+			has_country_flag = has_hall_module_propagation
+		}"
+		AMOUNT = @galactic_hall_module_propagation_assembly
+	}
+
 	triggered_planet_modifier = {
 		potential = {
 			exists = owner

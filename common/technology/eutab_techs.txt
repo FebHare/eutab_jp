@@ -184,11 +184,12 @@ tech_eutab_gaia_district = {
 			has_ethic = ethic_spiritualist
 			has_ethic = ethic_pacifist
 		}
-		modifier = {
-			factor = 3
-			has_ethic = ethic_fanatic_spiritualist
-			has_ethic = ethic_fanatic_pacifist
-		}
+		# you can't have both!
+		# modifier = {
+		# 	factor = 3
+		# 	has_ethic = ethic_fanatic_spiritualist
+		# 	has_ethic = ethic_fanatic_pacifist
+		# }
 		modifier = {
 			factor = 5
 			has_surveyed_class = pc_gaia
@@ -243,7 +244,7 @@ tech_eutab_foundation_institute = {
 		}
 		modifier = {
 			factor = 3
-			has_ethic = ethic_fanatic_materialist
+	       	is_fanatic_materialist = yes
 		}
 	}
 }
@@ -277,7 +278,7 @@ tech_eutab_comp_defence_plan = {
 		}
 		modifier = {
 			factor = 2
-			has_ethic = ethic_fanatic_pacifist
+	       	is_fanatic_pacifist = yes
 		}
 	}
 }
@@ -318,8 +319,8 @@ tech_eutab_auto_armory = {
 		modifier = {
 			factor = 2
 			OR = {
-				has_ethic = ethic_fanatic_materialist
-				has_ethic = ethic_fanatic_militarist
+				is_fanatic_materialist = yes
+				is_fanatic_militarist = yes
 			}
 		}
 	}

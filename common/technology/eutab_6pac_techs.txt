@@ -155,7 +155,7 @@ tech_eutab_sum_of_diff = {
 	weight_modifier = {
 		modifier = {
 			factor = 3
-			has_ethic = ethic_fanatic_pacifist
+			is_fanatic_pacifist = yes
 		}
 	}
 }
@@ -265,7 +265,7 @@ tech_eutab_genetic_data_vault = {
 	weight = @tier3weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_pacifist
+		is_fanatic_pacifist = yes
 		has_genetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -287,7 +287,7 @@ tech_eutab_evolutionary_agility = {
 	weight = @tier3weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_pacifist
+		is_fanatic_pacifist = yes
 		has_genetic_ascension = yes
 	}
 	gateway = eu_fanatic
@@ -309,7 +309,7 @@ tech_eutab_digital_afterlife = {
 	weight = @tier3weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_pacifist
+		is_fanatic_pacifist = yes
 		has_synthetic_ascension = yes
 		# OR = {
 		# 	has_ascension_perk = ap_the_flesh_is_weak
@@ -341,7 +341,7 @@ tech_eutab_universal_needs = {
 	weight = @tier3weight1
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_pacifist
+		is_fanatic_pacifist = yes
 		has_cybernetic_ascension = yes
 		# OR = {
 		# 	has_ascension_perk = ap_the_flesh_is_weak
@@ -365,7 +365,7 @@ tech_eutab_united_in_purpose = {
 	weight = @tier3weight1
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_pacifist
+		is_fanatic_pacifist = yes
 		eutab_has_mind_over_matter_or_similar = yes
 	}
 	gateway = eu_fanatic
@@ -386,7 +386,7 @@ tech_eutab_ascemic_writing = {
 	weight = @tier2weight3
 	is_custom_tech_1 = yes
 	potential = {
-		has_ethic = ethic_fanatic_pacifist
+		is_fanatic_pacifist = yes
 		eutab_has_mind_over_matter_or_similar = yes
 	}
 	gateway = eu_fanatic
