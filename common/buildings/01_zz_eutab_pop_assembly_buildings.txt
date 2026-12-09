@@ -108,6 +108,7 @@ building_spawning_pool = {
 	planet_limit = 1
 
 	category = pop_assembly
+	additional_ai_weight = @pop_assembly_ai_weight
 
 	building_sets = {
 		government
@@ -212,6 +213,7 @@ building_spawning_pool = {
 
 building_clone_vats = {
 	base_buildtime = @b1_time
+	additional_ai_weight = @[ pop_assembly_ai_weight * 1.5 ]
 
 	category = pop_assembly
 

@@ -2344,6 +2344,7 @@ building_eutab_adv_clone_vats = {
 	can_build = no
 
 	category = pop_assembly
+	additional_ai_weight = @[ pop_assembly_ai_weight * 1.5 ]
 
 	building_sets = {
 		government
