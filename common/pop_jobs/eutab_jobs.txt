@@ -540,14 +540,8 @@ eutab_judge = {
 		}
 	}
 
-	triggered_planet_modifier = {
-		potential = {
-			planet = { has_modifier = anticrime_campaign }
-		}
-		modifier = {
-			planet_crime_add = -10
-		}
-	}
+	inline_script = "jobs/job_enforcer_additional_modifiers"
+	inline_script = "jobs/enforcer_tag_modifiers"
 
 	weight = {
 		weight = @specialist_job_weight
