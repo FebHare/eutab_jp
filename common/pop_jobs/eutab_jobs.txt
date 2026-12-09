@@ -39,6 +39,15 @@ eutab_master_bio = {
 		}
 	}
 
+	# This job is based on EUTAB egalitarian tech.
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_egalitarian_ideological_reach_add = @civilian_ideological_reach
+	}
+	
 	weight = {
 		weight = @specialist_job_weight
 		modifier = {
@@ -115,6 +124,15 @@ eutab_minor_noble = {
 		upkeep = {
 			consumer_goods = 1.5
 		}
+	}
+
+	# This job is based on EUTAB authoritarian tech.
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_authoritarian_ideological_reach_add = @civilian_ideological_reach
 	}
 
 	planet_modifier = {
@@ -210,6 +228,8 @@ eutab_gladiator = {
 			consumer_goods = 0.5
 		}
 	}
+
+	inline_script = "jobs/soldier_tag_modifiers"
 
 	triggered_planet_modifier = {
 		potential = {
@@ -334,6 +354,14 @@ eutab_anthro = {
 		}
 	}
 
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_xenophile_ideological_reach_add = @trader_ideological_reach
+	}
+
 	weight = {
 		weight = @specialist_job_weight
 		modifier = {
@@ -400,6 +428,14 @@ eutab_ranger = {
 			unity = 2.5
 			trade = 3
 		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_pacifist_ideological_reach_add = @entertainer_ideological_reach
 	}
 
 	triggered_planet_modifier = {
@@ -741,6 +777,14 @@ eutab_genetic_chronicler = {
 		}
 	}
 
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_pacifist_ideological_reach_add = @entertainer_ideological_reach
+	}
+
 	planet_modifier = {
 		planet_jobs_society_research_produces_mult = 0.05
 	}
@@ -829,6 +873,8 @@ eutab_shroud_lord = {
 		}
 	}
 
+	inline_script = "jobs/priest_modifiers"
+	
 	planet_modifier = {
 		pop_slave_bonus_workforce_mult = 0.05
 	}

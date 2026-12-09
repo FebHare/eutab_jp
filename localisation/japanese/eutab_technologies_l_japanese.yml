@@ -210,8 +210,6 @@
  ## Fanatic
  tech_eutab_even_playing_field: "条件の平等"
  tech_eutab_even_playing_field_desc: "この研究は、我々の帝国に生まれてくる子供たちが、人生の足かせとなるようなどんな種類の障害に苦しむことがないよう、遺伝子操作に力を入れている。"
-# tech_eutab_adaptation_lab: "Customised Frontier Approaches"
-# tech_eutab_adaptation_lab_desc: "Appoint a central authority to assist new colonies in their development. Specifically a dedicated laboratory to study biological samples for anomalies and nutritional value."
  tech_eutab_adaptation_lab: "辺境別に特化したアプローチ"
  tech_eutab_adaptation_lab_desc: "中央当局に、新しい植民地の発展に対する支援を行わせる。特に、異常や栄養価値についての生物学的試料を研究する専門研究所の設立を。"
  tech_eutab_dd_implants: "直接民主制インプラント"
